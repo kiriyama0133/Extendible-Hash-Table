@@ -1,0 +1,10 @@
+CompileFlags:
+  CompilationDatabase: build/vcpkg-default
+  Remove:
+    - /std:c++*
+    - -std:c++*
+    - /W*
+    - /permissive*
+    - -fmodules-ts
+Diagnostics:
+  UnusedIncludes: Strict

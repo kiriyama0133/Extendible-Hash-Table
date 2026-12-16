@@ -1,0 +1,68 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ALL_BUILD", "ALL_BUILD.vcxproj", "{8D724C34-0880-3623-80E0-774B26B30017}"
+	ProjectSection(ProjectDependencies) = postProject
+		{E9D8C4B4-279A-3DD9-9635-8063AB5B2CA9} = {E9D8C4B4-279A-3DD9-9635-8063AB5B2CA9}
+		{BFD6BBCE-D518-3EEF-A2ED-371DEF9BBBDA} = {BFD6BBCE-D518-3EEF-A2ED-371DEF9BBBDA}
+		{590E2FCD-A0B3-3B23-8169-497451ACBED5} = {590E2FCD-A0B3-3B23-8169-497451ACBED5}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "GreeterStandalone", "GreeterStandalone.vcxproj", "{E9D8C4B4-279A-3DD9-9635-8063AB5B2CA9}"
+	ProjectSection(ProjectDependencies) = postProject
+		{BFD6BBCE-D518-3EEF-A2ED-371DEF9BBBDA} = {BFD6BBCE-D518-3EEF-A2ED-371DEF9BBBDA}
+		{590E2FCD-A0B3-3B23-8169-497451ACBED5} = {590E2FCD-A0B3-3B23-8169-497451ACBED5}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Hashlib", "_deps\greeter-build\Hashlib.vcxproj", "{BFD6BBCE-D518-3EEF-A2ED-371DEF9BBBDA}"
+	ProjectSection(ProjectDependencies) = postProject
+		{590E2FCD-A0B3-3B23-8169-497451ACBED5} = {590E2FCD-A0B3-3B23-8169-497451ACBED5}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ZERO_CHECK", "ZERO_CHECK.vcxproj", "{590E2FCD-A0B3-3B23-8169-497451ACBED5}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+		MinSizeRel|x64 = MinSizeRel|x64
+		RelWithDebInfo|x64 = RelWithDebInfo|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8D724C34-0880-3623-80E0-774B26B30017}.Debug|x64.ActiveCfg = Debug|x64
+		{8D724C34-0880-3623-80E0-774B26B30017}.Release|x64.ActiveCfg = Release|x64
+		{8D724C34-0880-3623-80E0-774B26B30017}.MinSizeRel|x64.ActiveCfg = MinSizeRel|x64
+		{8D724C34-0880-3623-80E0-774B26B30017}.RelWithDebInfo|x64.ActiveCfg = RelWithDebInfo|x64
+		{E9D8C4B4-279A-3DD9-9635-8063AB5B2CA9}.Debug|x64.ActiveCfg = Debug|x64
+		{E9D8C4B4-279A-3DD9-9635-8063AB5B2CA9}.Debug|x64.Build.0 = Debug|x64
+		{E9D8C4B4-279A-3DD9-9635-8063AB5B2CA9}.Release|x64.ActiveCfg = Release|x64
+		{E9D8C4B4-279A-3DD9-9635-8063AB5B2CA9}.Release|x64.Build.0 = Release|x64
+		{E9D8C4B4-279A-3DD9-9635-8063AB5B2CA9}.MinSizeRel|x64.ActiveCfg = MinSizeRel|x64
+		{E9D8C4B4-279A-3DD9-9635-8063AB5B2CA9}.MinSizeRel|x64.Build.0 = MinSizeRel|x64
+		{E9D8C4B4-279A-3DD9-9635-8063AB5B2CA9}.RelWithDebInfo|x64.ActiveCfg = RelWithDebInfo|x64
+		{E9D8C4B4-279A-3DD9-9635-8063AB5B2CA9}.RelWithDebInfo|x64.Build.0 = RelWithDebInfo|x64
+		{BFD6BBCE-D518-3EEF-A2ED-371DEF9BBBDA}.Debug|x64.ActiveCfg = Debug|x64
+		{BFD6BBCE-D518-3EEF-A2ED-371DEF9BBBDA}.Debug|x64.Build.0 = Debug|x64
+		{BFD6BBCE-D518-3EEF-A2ED-371DEF9BBBDA}.Release|x64.ActiveCfg = Release|x64
+		{BFD6BBCE-D518-3EEF-A2ED-371DEF9BBBDA}.Release|x64.Build.0 = Release|x64
+		{BFD6BBCE-D518-3EEF-A2ED-371DEF9BBBDA}.MinSizeRel|x64.ActiveCfg = MinSizeRel|x64
+		{BFD6BBCE-D518-3EEF-A2ED-371DEF9BBBDA}.MinSizeRel|x64.Build.0 = MinSizeRel|x64
+		{BFD6BBCE-D518-3EEF-A2ED-371DEF9BBBDA}.RelWithDebInfo|x64.ActiveCfg = RelWithDebInfo|x64
+		{BFD6BBCE-D518-3EEF-A2ED-371DEF9BBBDA}.RelWithDebInfo|x64.Build.0 = RelWithDebInfo|x64
+		{590E2FCD-A0B3-3B23-8169-497451ACBED5}.Debug|x64.ActiveCfg = Debug|x64
+		{590E2FCD-A0B3-3B23-8169-497451ACBED5}.Debug|x64.Build.0 = Debug|x64
+		{590E2FCD-A0B3-3B23-8169-497451ACBED5}.Release|x64.ActiveCfg = Release|x64
+		{590E2FCD-A0B3-3B23-8169-497451ACBED5}.Release|x64.Build.0 = Release|x64
+		{590E2FCD-A0B3-3B23-8169-497451ACBED5}.MinSizeRel|x64.ActiveCfg = MinSizeRel|x64
+		{590E2FCD-A0B3-3B23-8169-497451ACBED5}.MinSizeRel|x64.Build.0 = MinSizeRel|x64
+		{590E2FCD-A0B3-3B23-8169-497451ACBED5}.RelWithDebInfo|x64.ActiveCfg = RelWithDebInfo|x64
+		{590E2FCD-A0B3-3B23-8169-497451ACBED5}.RelWithDebInfo|x64.Build.0 = RelWithDebInfo|x64
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7237DDE0-3880-39E6-8D90-D645057F24CD}
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal
