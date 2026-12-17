@@ -1,5 +1,6 @@
 #pragma once
 
+#include <sys/stat.h>
 #include <cstddef>
 #include <cstdint>
 #include <limits>
@@ -31,6 +32,20 @@ namespace hashTab {
             return checked_round_bucket_count();
         }
 
+        std::size_t bucket_index(std::size_t hash) const {
+            const std::size_t modulus = round_bucket_count();
+            std::size_t index = hash % modulus;
+            if (index < split_pointer) {
+                index = hash % checked_double(modulus);
+            }
+            return index;
+        }
+
+        bool should_expand(std::size_t element_count) const noexcept {
+            return  (static_cast<double>(element_count) / static_cast<double>(bucket_count))
+                > max_load_factor;
+        }
+
         private:
             // according to level now, count linear hashtable's count of bucket this round
             std::size_t checked_round_bucket_count() const {
@@ -43,5 +58,12 @@ namespace hashTab {
                     }
                 return base_bucket_count << level;
             }
-    }
+
+            static std::size_t checked_double(std::size_t value) {
+                if (value > std::numeric_limits<std::size_t>::max() / 2) {
+                    throw std::overflow_error("LinearHashState modules overflow");
+                }
+                return value * 2;
+            }
+    };
 }
