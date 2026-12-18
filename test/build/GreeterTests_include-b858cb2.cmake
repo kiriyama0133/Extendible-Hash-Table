@@ -1,5 +1,0 @@
-if(EXISTS "E:/CPP/hashBucket/test/build/GreeterTests_tests-b858cb2.cmake")
-  include("E:/CPP/hashBucket/test/build/GreeterTests_tests-b858cb2.cmake")
-else()
-  add_test(GreeterTests_NOT_BUILT-b858cb2 GreeterTests_NOT_BUILT-b858cb2)
-endif()
