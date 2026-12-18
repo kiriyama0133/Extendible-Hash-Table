@@ -1,5 +1,6 @@
 #pragma once
 
+#include <array>
 #include <cstddef>
 #include <memory>
 #include <optional>
@@ -40,7 +41,7 @@ namespace hashTab {
         bool empty() const noexcept {
             return size_ == 0;
         }
-        static constexpr std::size_t capcity() noexcept {
+        static constexpr std::size_t capacity() noexcept {
             return Capacity;
         }
     public:
@@ -65,7 +66,7 @@ namespace hashTab {
                     continue;
                 }
                 EntryType& entry = *slot;
-                if (entry.hash && entry.key == key) {
+                if (entry.hash == hash && entry.key == key) {
                     return std::addressof(entry);
                 }
             }
@@ -111,8 +112,8 @@ namespace hashTab {
         BucketPage& ensure_next() {
             if (!next_) {
                 next_ = std::make_unique<BucketPage>();
-                return *next_;
             }
+            return *next_;
         }
 
         template<typename Function>
@@ -132,6 +133,20 @@ namespace hashTab {
                 }
             }
         }
+
+        EntryType* emplace_entry(EntryType&& entry) {
+                if (full()) {
+                    return nullptr;
+                }
+                for (auto& slot : entries_) {
+                    if (!slot) {
+                        slot.emplace(std::move(entry));
+                        ++size_;
+                        return std::addressof(*slot);
+                    }
+                }
+                return nullptr;
+            }
 
     private:
         std::array<std::optional<EntryType>, Capacity> entries_ {}; // storage

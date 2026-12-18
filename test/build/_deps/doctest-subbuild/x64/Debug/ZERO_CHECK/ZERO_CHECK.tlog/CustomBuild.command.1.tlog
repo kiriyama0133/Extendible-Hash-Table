@@ -1,0 +1,10 @@
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\DOCTEST-SUBBUILD\CMAKEFILES\983E1268F81FAC5A6F121A421353BC07\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/CPP/hashBucket/test/build/_deps/doctest-subbuild -BE:/CPP/hashBucket/test/build/_deps/doctest-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file E:/CPP/hashBucket/test/build/_deps/doctest-subbuild/doctest-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,150 @@
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\DOCTEST-SUBBUILD\CMAKEFILES\6D2733FDB2DE6B93A23D217E48B97B21\DOCTEST-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P E:/CPP/hashBucket/test/build/_deps/doctest-subbuild/doctest-populate-prefix/tmp/doctest-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/CPP/hashBucket/test/build/_deps/doctest-subbuild/doctest-populate-prefix/src/doctest-populate-stamp/Debug/doctest-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\DOCTEST-SUBBUILD\CMAKEFILES\6D2733FDB2DE6B93A23D217E48B97B21\DOCTEST-POPULATE-DOWNLOAD.RULE
+setlocal
+cd E:\CPP\hashBucket\test\build\_deps
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P E:/CPP/hashBucket/test/build/_deps/doctest-subbuild/doctest-populate-prefix/tmp/doctest-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/CPP/hashBucket/test/build/_deps/doctest-subbuild/doctest-populate-prefix/src/doctest-populate-stamp/Debug/doctest-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\DOCTEST-SUBBUILD\CMAKEFILES\6D2733FDB2DE6B93A23D217E48B97B21\DOCTEST-POPULATE-UPDATE.RULE
+setlocal
+cd E:\CPP\hashBucket\test\build\_deps\doctest-src
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P E:/CPP/hashBucket/test/build/_deps/doctest-subbuild/doctest-populate-prefix/tmp/doctest-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\DOCTEST-SUBBUILD\CMAKEFILES\6D2733FDB2DE6B93A23D217E48B97B21\DOCTEST-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/CPP/hashBucket/test/build/_deps/doctest-subbuild/doctest-populate-prefix/src/doctest-populate-stamp/Debug/doctest-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\DOCTEST-SUBBUILD\CMAKEFILES\6D2733FDB2DE6B93A23D217E48B97B21\DOCTEST-POPULATE-CONFIGURE.RULE
+setlocal
+cd E:\CPP\hashBucket\test\build\_deps\doctest-build
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/CPP/hashBucket/test/build/_deps/doctest-subbuild/doctest-populate-prefix/src/doctest-populate-stamp/Debug/doctest-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\DOCTEST-SUBBUILD\CMAKEFILES\6D2733FDB2DE6B93A23D217E48B97B21\DOCTEST-POPULATE-BUILD.RULE
+setlocal
+cd E:\CPP\hashBucket\test\build\_deps\doctest-build
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/CPP/hashBucket/test/build/_deps/doctest-subbuild/doctest-populate-prefix/src/doctest-populate-stamp/Debug/doctest-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\DOCTEST-SUBBUILD\CMAKEFILES\6D2733FDB2DE6B93A23D217E48B97B21\DOCTEST-POPULATE-INSTALL.RULE
+setlocal
+cd E:\CPP\hashBucket\test\build\_deps\doctest-build
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/CPP/hashBucket/test/build/_deps/doctest-subbuild/doctest-populate-prefix/src/doctest-populate-stamp/Debug/doctest-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\DOCTEST-SUBBUILD\CMAKEFILES\6D2733FDB2DE6B93A23D217E48B97B21\DOCTEST-POPULATE-TEST.RULE
+setlocal
+cd E:\CPP\hashBucket\test\build\_deps\doctest-build
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/CPP/hashBucket/test/build/_deps/doctest-subbuild/doctest-populate-prefix/src/doctest-populate-stamp/Debug/doctest-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\DOCTEST-SUBBUILD\CMAKEFILES\4A3CF6EDE3450C6E29817154B2A07349\DOCTEST-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory E:/CPP/hashBucket/test/build/_deps/doctest-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/CPP/hashBucket/test/build/_deps/doctest-subbuild/CMakeFiles/Debug/doctest-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/CPP/hashBucket/test/build/_deps/doctest-subbuild/doctest-populate-prefix/src/doctest-populate-stamp/Debug/doctest-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\DOCTEST-SUBBUILD\CMAKEFILES\983E1268F81FAC5A6F121A421353BC07\DOCTEST-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\DOCTEST-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/CPP/hashBucket/test/build/_deps/doctest-subbuild -BE:/CPP/hashBucket/test/build/_deps/doctest-subbuild --check-stamp-file E:/CPP/hashBucket/test/build/_deps/doctest-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

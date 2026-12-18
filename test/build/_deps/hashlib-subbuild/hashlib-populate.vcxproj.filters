@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="E:\CPP\hashBucket\test\build\_deps\hashlib-subbuild\CMakeFiles\d75bfb094a2363cc3d93e4ead10f11ef\hashlib-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\CPP\hashBucket\test\build\_deps\hashlib-subbuild\CMakeFiles\d75bfb094a2363cc3d93e4ead10f11ef\hashlib-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\CPP\hashBucket\test\build\_deps\hashlib-subbuild\CMakeFiles\d75bfb094a2363cc3d93e4ead10f11ef\hashlib-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\CPP\hashBucket\test\build\_deps\hashlib-subbuild\CMakeFiles\d75bfb094a2363cc3d93e4ead10f11ef\hashlib-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\CPP\hashBucket\test\build\_deps\hashlib-subbuild\CMakeFiles\d75bfb094a2363cc3d93e4ead10f11ef\hashlib-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\CPP\hashBucket\test\build\_deps\hashlib-subbuild\CMakeFiles\d75bfb094a2363cc3d93e4ead10f11ef\hashlib-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\CPP\hashBucket\test\build\_deps\hashlib-subbuild\CMakeFiles\d75bfb094a2363cc3d93e4ead10f11ef\hashlib-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\CPP\hashBucket\test\build\_deps\hashlib-subbuild\CMakeFiles\d75bfb094a2363cc3d93e4ead10f11ef\hashlib-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\CPP\hashBucket\test\build\_deps\hashlib-subbuild\CMakeFiles\4f124320823d0fed32cf6bf9dd003cf7\hashlib-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\CPP\hashBucket\test\build\_deps\hashlib-subbuild\CMakeFiles\2b4c5ea42f6474eb170b057fef896f45\hashlib-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\CPP\hashBucket\test\build\_deps\hashlib-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="E:\CPP\hashBucket\test\build\_deps\hashlib-subbuild\CMakeFiles\hashlib-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{2D1CA101-4F28-321B-8755-110C6CC4FC08}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

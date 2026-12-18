@@ -1,0 +1,150 @@
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\FORMAT.CMAKE-SUBBUILD\CMAKEFILES\AA7370B95478A4CB4DC62090A10572B4\FORMAT.CMAKE-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P E:/CPP/hashBucket/test/build/_deps/format.cmake-subbuild/format.cmake-populate-prefix/tmp/format.cmake-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/CPP/hashBucket/test/build/_deps/format.cmake-subbuild/format.cmake-populate-prefix/src/format.cmake-populate-stamp/Debug/format.cmake-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\FORMAT.CMAKE-SUBBUILD\CMAKEFILES\AA7370B95478A4CB4DC62090A10572B4\FORMAT.CMAKE-POPULATE-DOWNLOAD.RULE
+setlocal
+cd E:\CPP\hashBucket\test\build\_deps
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P E:/CPP/hashBucket/test/build/_deps/format.cmake-subbuild/format.cmake-populate-prefix/tmp/format.cmake-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/CPP/hashBucket/test/build/_deps/format.cmake-subbuild/format.cmake-populate-prefix/src/format.cmake-populate-stamp/Debug/format.cmake-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\FORMAT.CMAKE-SUBBUILD\CMAKEFILES\AA7370B95478A4CB4DC62090A10572B4\FORMAT.CMAKE-POPULATE-UPDATE.RULE
+setlocal
+cd E:\CPP\hashBucket\test\build\_deps\format.cmake-src
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P E:/CPP/hashBucket/test/build/_deps/format.cmake-subbuild/format.cmake-populate-prefix/tmp/format.cmake-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\FORMAT.CMAKE-SUBBUILD\CMAKEFILES\AA7370B95478A4CB4DC62090A10572B4\FORMAT.CMAKE-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/CPP/hashBucket/test/build/_deps/format.cmake-subbuild/format.cmake-populate-prefix/src/format.cmake-populate-stamp/Debug/format.cmake-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\FORMAT.CMAKE-SUBBUILD\CMAKEFILES\AA7370B95478A4CB4DC62090A10572B4\FORMAT.CMAKE-POPULATE-CONFIGURE.RULE
+setlocal
+cd E:\CPP\hashBucket\test\build\_deps\format.cmake-build
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/CPP/hashBucket/test/build/_deps/format.cmake-subbuild/format.cmake-populate-prefix/src/format.cmake-populate-stamp/Debug/format.cmake-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\FORMAT.CMAKE-SUBBUILD\CMAKEFILES\AA7370B95478A4CB4DC62090A10572B4\FORMAT.CMAKE-POPULATE-BUILD.RULE
+setlocal
+cd E:\CPP\hashBucket\test\build\_deps\format.cmake-build
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/CPP/hashBucket/test/build/_deps/format.cmake-subbuild/format.cmake-populate-prefix/src/format.cmake-populate-stamp/Debug/format.cmake-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\FORMAT.CMAKE-SUBBUILD\CMAKEFILES\AA7370B95478A4CB4DC62090A10572B4\FORMAT.CMAKE-POPULATE-INSTALL.RULE
+setlocal
+cd E:\CPP\hashBucket\test\build\_deps\format.cmake-build
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/CPP/hashBucket/test/build/_deps/format.cmake-subbuild/format.cmake-populate-prefix/src/format.cmake-populate-stamp/Debug/format.cmake-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\FORMAT.CMAKE-SUBBUILD\CMAKEFILES\AA7370B95478A4CB4DC62090A10572B4\FORMAT.CMAKE-POPULATE-TEST.RULE
+setlocal
+cd E:\CPP\hashBucket\test\build\_deps\format.cmake-build
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/CPP/hashBucket/test/build/_deps/format.cmake-subbuild/format.cmake-populate-prefix/src/format.cmake-populate-stamp/Debug/format.cmake-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\FORMAT.CMAKE-SUBBUILD\CMAKEFILES\D04F62BEAD9A649E933E79ADD2711510\FORMAT.CMAKE-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory E:/CPP/hashBucket/test/build/_deps/format.cmake-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/CPP/hashBucket/test/build/_deps/format.cmake-subbuild/CMakeFiles/Debug/format.cmake-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/CPP/hashBucket/test/build/_deps/format.cmake-subbuild/format.cmake-populate-prefix/src/format.cmake-populate-stamp/Debug/format.cmake-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\FORMAT.CMAKE-SUBBUILD\CMAKEFILES\CD880B7AF2D51B634B0E0E45E5420DAC\FORMAT.CMAKE-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\CPP\HASHBUCKET\TEST\BUILD\_DEPS\FORMAT.CMAKE-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/CPP/hashBucket/test/build/_deps/format.cmake-subbuild -BE:/CPP/hashBucket/test/build/_deps/format.cmake-subbuild --check-stamp-file E:/CPP/hashBucket/test/build/_deps/format.cmake-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
